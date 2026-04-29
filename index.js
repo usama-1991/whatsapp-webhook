@@ -3,7 +3,7 @@ const app = express();
 app.use(express.json());
 
 const VERIFY_TOKEN = 'realestate2024';
-const MAKE_URL = 'https://senenzo.app.n8n.cloud/webhook/91cccc5a-7508-4a94-9143-2ee2f82b4668';
+const MAKE_URL = 'https://senenzo.app.n8n.cloud/webhook/0c7453b6-3b51-4c38-afc5-61c5ddd742a5';
 
 app.get('/webhook', (req, res) => {
   const mode = req.query['hub.mode'];
